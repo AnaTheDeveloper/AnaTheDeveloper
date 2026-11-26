@@ -1,55 +1,130 @@
-<!-- Intro  -->
+
+<!-- Introduction -->
 
 <h1 align="center">
-        <samp>&gt; Hey There!, I am
-                <b><a target="_blank" href="https://www.linkedin.com/in/ana-edwards">Ana Edwards 👩🏻‍💻</a></b>
-        </samp>
+    <samp>&gt; Hey there! I'm
+        <b><a href="https://www.linkedin.com/in/ana-edwards">Ana Edwards 👩🏻‍💻</a></b>
+    </samp>
 </h1>
 
 <br/>
 
-<!-- Banner  -->
+![Profile Banner](https://github.com/AnaTheDeveloper/AnaTheDeveloper/assets/76181662/5b4c6e01-0653-4efd-9a53-402a19e1cca8)
 
-![Dark Blue   Yellow Geometric Businessman LinkedIn Banner](https://github.com/AnaTheDeveloper/AnaTheDeveloper/assets/76181662/5b4c6e01-0653-4efd-9a53-402a19e1cca8)
+<h3 align="center">
+    Software Engineer | Full-Stack Development | AI Tooling
+</h3>
 
-<!-- Introduction  -->
+I'm a London-based Software Engineer with over four years of commercial experience at a fintech scale-up, progressing from a software development apprentice with no coding background to independently owning production services.
 
-I am a frontend developer with four years at a fintech scale-up, working across React, TypeScript, JavaScript, HTML, SCSS and Vue, with backend contributions in Node.js, NestJS and C#. I went from an apprentice with no coding background to owning production services in four years, and I got the most satisfaction from taking something from a blank page to a working, shipped feature.
+My experience spans frontend and backend development, microservices, international financial integrations, performance optimisation and AI-powered engineering tooling.
 
-As the sole frontend developer on my squad, I owned two production microservices outright; a NestJS report-generation service and a React/Node serverless CRM integration, and shipped features across the UK, US/Canada and Australia to dozens of white-labelled partner brands. I held full merge and deployment authority across four services, including a customer-facing marketplace and an internal brokerage platform, and was trusted with some of the most senior internal access permissions at the company. I also built out AI tooling for engineering teams; Claude Code skills and plugins for ticket comprehension, design review and design-system checks, work that ended up used well beyond engineering.
+At Swoop Funding, I was the sole frontend developer in the Data Connections squad, owned two production services and held independent production deployment authority across four services. I delivered customer-facing applications and integrations across the UK, US, Canada and Australia, supporting dozens of white-labelled partner brands.
 
-<!-- Tech Stack  -->
-## Tech Stack
+I particularly enjoy taking ownership of complex problems, working across technical boundaries and turning ideas into production-ready solutions.
 
-| Frontend      | Backend       | Data & ML      | Cloud & CI/CD     | Tools         |
-|---------------|---------------|-----------------|-------------------|---------------|
-| React         | Node.js       | MongoDB         | Azure DevOps      | Git           |
-| Vue.js        | NestJS        | SQL             | Azure Pipelines   | Jira          |
-| TypeScript    | C#            | NumPy / Pandas  | GitHub Actions    | Confluence    |
-| JavaScript    | Microservices | scikit-learn    | Docker            | Figma         |
-| HTML / SCSS   | REST APIs     | TensorFlow      | Kubernetes        | Postman       |
-| Design tokens |               | Tableau / Power BI | Grafana        | Segment       |
+<!-- Professional Achievements -->
 
-- **Testing:** Jest, Vitest, Playwright, TDD, BDD
-- **Identity & Security:** Azure AD B2C, Auth0, OAuth, JWT, RBAC
-- **AI tooling:** Claude, Claude Code, Claude Design, Gemini - skills, plugins, hooks and MCP integrations
+## 🚀 Selected Engineering Achievements
 
-<!-- What I worked on -->
+- **Microservice Modernisation:** Migrated a production PDF-generation service from NestJS 6 to 11, Node.js 12 to 20 and Puppeteer v2 to v24, achieving 30–40% faster generation, 47% lower memory usage and a 49% smaller Docker image, with zero release-attributable errors.
 
-## What I worked on
-- 🔌 Led a Vue open-banking build for the US/Canada market, reaching nearly half the connection volume of the established UK market within seven weeks of launch
-- 🛠️ Owned and modernised a PDF-generation microservice (NestJS 6→11, Node 12→20, Puppeteer v2→v24), landing 30-40% faster generation and 47% lower memory usage
-- 📊 Designed and shipped a customer-facing report redesign across four codebases, from proof of concept through to release
-- 🤖 Built Claude Code skills and plugins for ticket comprehension, design review and design-system sync - the most-activated skill in the company's usage dashboard
-- 🔑 Was trusted with senior-level production and admin access, deploying the majority of my own releases
+- **International Open Banking:** Built the Vue frontend for US and Canadian open banking integrations, reaching nearly half the established UK connection volume within seven weeks of launch.
 
-<!-- Currently -->
-Currently
+- **Product Engineering:** Designed and delivered a customer-facing Business Health Report redesign across four codebases, from proof of concept through to production.
 
-- 🌱 Sharpening my JavaScript fundamentals and preparing for technical interviews
-- 📚 960+ hours of logged professional development across two software development apprenticeships (Distinction, Level 4)
+- **Customer Experience:** Led a client intake redesign and developed a bulk client creation feature that processed 7,805 records across 54 bulk additions.
+
+- **Production Ownership:** Held code ownership of two production repositories and independent deployment permissions across four services, deploying 77% of my own releases in 2026.
+
+- **Engineering Enablement:** Supported the onboarding of four senior developers and authored technical onboarding documentation covering repositories, CI/CD pipelines, team responsibilities and internal engineering tooling.
+
+<!-- AI Engineering -->
+
+## 🤖 AI Engineering & Developer Productivity
+
+I'm particularly interested in how AI can improve engineering workflows, developer experience and organisational productivity.
+
+My experience includes:
+
+- Developing custom Claude Code skills and plugins for Jira ticket analysis and creation, design reviews and design-system synchronisation.
+- Building MCP integrations across engineering tools and workflows.
+- Developing an AI ticket-analysis skill that ranked first for activation on the company's internal usage dashboard.
+- Supporting the adoption of AI tooling beyond engineering, including QA, product and delivery teams.
+- Prototyping automated Dependabot triage and on-demand Claude Code pull request reviews.
+- Identifying potential code review bottlenecks associated with increased AI-assisted development and proposing automated review workflows for commercial repositories.
+
+My interests extend beyond AI-assisted code generation to the wider challenges of integrating AI into established engineering environments.
+
+<!-- Technical Skills -->
+
+## 🛠️ Technical Skills
+
+| Frontend | Backend & Data | DevOps & Observability | AI & Automation |
+|---|---|---|---|
+| React | Node.js | Azure DevOps | Claude Code |
+| Vue.js | NestJS | Azure Pipelines | Claude Design |
+| TypeScript | C# | GitHub Actions | MCP Integrations |
+| JavaScript | MongoDB | Docker | AI Skills & Plugins |
+| HTML / CSS / SCSS | SQL | Kubernetes | AI Hooks & Rules |
+| Design Systems | REST APIs | Grafana | Dependabot |
+| Design Tokens | Microservices | Elasticsearch | AI Workflow Automation |
+| Responsive Design | Serverless | Kibana / Lens | AI-Assisted Code Review |
+
+### Testing & Software Quality
+
+Jest · Vitest · Playwright · Unit Testing · Integration Testing · E2E Testing · TDD · BDD · SonarCloud · Code Review
+
+### Identity & Access Management
+
+Azure AD B2C · Auth0 · OAuth · JWT · RBAC
+
+### Engineering & Collaboration Tools
+
+Git · Jira · Confluence · Figma · Postman · Swagger · Segment · Amplitude · Sentry
+
+### Additional Data Science Experience
+
+Python · R · NumPy · Pandas · scikit-learn · TensorFlow · Tableau · Power BI
+
+<!-- Professional GitHub -->
+
+## 💼 Professional Engineering Experience
+
+Most of my commercial software development work was carried out in private repositories.
+
+My historical professional contribution activity and public engineering automation sandbox can be found on my professional GitHub account:
+
+[![Professional GitHub](https://img.shields.io/badge/GitHub-AnaAtWork-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnaAtWork)
+
+Some historical contributions are no longer visible following the transition away from my former employer's email and organisation access.
+
+<!-- Qualifications -->
+
+## 🎓 Qualifications & Professional Development
+
+- Level 4 Software Development Apprenticeship — Distinction
+- Level 3 Software Development Apprenticeship — Merit
+- BCS Level 3 Programming
+- BCS Software Development Context and Methodologies
+- BCS Foundation Award in Machine Learning
+- 960+ hours of logged off-the-job professional development across two software development apprenticeships
+
+<!-- Current Interests -->
+
+## 🌱 Current Areas of Interest
+
+- AI Implementation & Engineering Automation
+- Agentic Workflows & MCP
+- Developer Experience & Productivity
+- Software Architecture
+- Full-Stack Engineering
+- Performance Optimisation
+- Engineering Quality & Observability
 
 <!-- Connect -->
-## Let's Connect
+
+## 🤝 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-edwards)
+
